@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div class="container">
+               <h1>Expense Traker</h1>
+          <div class="money-ctn">
+                   <h3>Youre Balance</h3>
+                   <p id="balance">$0.00</p>
+           <div class="my">
+               <div class="income">
+                   <h4>Income</h4>
+                   <p id="incomeField">$0.00</p>
+               </div>
+                  <div class="expenses" >
+                       <h4>Expenses</h4>
+                       <p id="expensesField">$0.00</p>
+                 </div>  
+               </div>
+            </div>            
+        <div class="sammarry">
+             <div id="transactions">
+               <h2>Transactions</h2>
+                  <ul id="placeHolder">
+
+                 </ul>
+             </div>
+                 <div class="inputField">
+                      <h1>Add Transaction</h1>
+                      <form>
+                          <div class="field">
+                             <label for="incomeField" >Enter description</label>
+                             <input id="incomeF" type="text" placeholder="Enter description...">
+                          </div>
+                               <div class="field">
+                                      <label for="expensesField">Enter amount</label>
+                                      <input id="expensesF" type="text" placeholder="Enter amount...">
+                                      <small>use negative (-) for expenses and (+) for income</small>
+                                   </div>
+                         <div class="btn-row">
+                            <button type="button" onclick="add()" id="btn">Add description</button>   
+                             <button type="button" onclick="remove()" id="bt">Remove Last description</button>                                   
+                         </div>
+                     </form>
+               
+        </div>
+   </div>
+    <script src="script.js">
+</script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+.container {
+    background: linear-gradient(135deg, #ece9e6, #ffffff);
+    min-width: fit-content;
+    border-radius: 15px;
+    font-family: 'Poppins', sans-serif;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+#balance {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2f4f4f;
+    margin-bottom: 15px;
+}
+
+.money-ctn {
+    background: linear-gradient(135deg, #a8d5ba, #6b8e23);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    font-size: 1.2rem;
+    border-radius: 12px;
+    margin: 20px auto;
+    font-weight: bolder;
+    padding: 25px;
+    text-align: center;
+    color: #fff;
+}
+
+.my {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.income, .expenses {
+    border-radius: 12px;
+    background-color: #fff;
+    color:#2e7d32;
+    font-size: 1.2rem;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.income:hover, .expenses:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.sammarry {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+form {
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #6b8e23;
+    outline: none;
+}
+
+button {
+    font-size: 1rem;
+    border-radius: 6px;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+#btn {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: white;
+}
+
+#bt {
+    background: linear-gradient(135deg, #f44336, #c62828);
+    color: white;
+}
+
+.inputField {
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+li {
+    background: #fff;
+    width: 90%;
+    border-radius: 6px;
+    display: flex;
+    padding: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-top: 10px;
+    justify-content: space-between;
+    opacity: 0;                /* start invisible */
+    transform: translateY(10px); /* start slightly shifted */
+    animation: fadeIn 0.4s ease forwards; /* animate in */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+li:hover {
+    transform: translateX(5px);
+}
+#transactions {
+    max-height: 250px;   
+    overflow-y: auto;    
+    padding-right: 5px;  
+}
+
+
+#transactions::-webkit-scrollbar {
+    width: 8px;
+}
+
+#transactions::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#transactions::-webkit-scrollbar-thumb {
+    background: #6b8e23;
+    border-radius: 10px;
+}
+
+#transactions::-webkit-scrollbar-thumb:hover {
+    background: #4caf50;
+}
